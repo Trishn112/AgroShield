@@ -1,17 +1,6 @@
 
-# Run and deploy your AI Studio app
+# KISAN SARTHI FOR FARMERS
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/4a385535-9f5e-4e28-a6c5-cb9814ab08d4
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- Engineered a full-stack agricultural platform featuring Gemini 2.5 Flash-powered crop image analysis, structured disease diagnostics and AI-generated treatment recommendations.
+- Developed 3 AI backend endpoints for crop diagnosis, agricultural chat and irrigation guidance, incorporating response caching and request throttling.
+- Integrated weather forecasting and air-quality monitoring through WeatherAPI and WAQI, with environmental crop-risk scoring and Firebase-backed data persistence.
